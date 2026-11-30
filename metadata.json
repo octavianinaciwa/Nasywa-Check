@@ -1,0 +1,6 @@
+{
+  "name": "VibeCheck Chat AI",
+  "description": "Aplikasi analisis mood dan sinyal ketertarikan percakapan chat berbasis AI dan integrasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
